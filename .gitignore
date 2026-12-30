@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+dist-web/
+dist-android/
+dist-ios/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+.env*.local
+.DS_Store
+npm-debug.*
+yarn-debug.*
+yarn-error.*
